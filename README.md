@@ -1,5 +1,17 @@
 # Version management & update
 
+```r
+R.version.string
+R.version[c("version.string", "platform", "os")]
+packageVersion("INLA")
+packageVersion("rstan")
+packageVersion("ggplot2")
+packageVersion("dplyr")
+```
+
+1. Install [New Version: click .exe](https://cran.r-project.org/bin/windows/base/old/) (or [website](https://www.r-project.org/))
+2. If necesarily, delete all package from the defalt file of the local desktop (check libPaths())
+3. Install new R package appropriate for the latest version of R
 
 ```r
 target_lib <- .libPaths()[1]
