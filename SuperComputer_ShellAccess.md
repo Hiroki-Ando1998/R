@@ -10,8 +10,15 @@ cd ~
 
 (2) 共有ライブラリパス（LD_LIBRARY_PATH）を通す: 
 計算ノードに入った直後は LD_LIBRARY_PATH に GDAL 3.8.5 / GEOS 3.9.5 / PROJ 9.4.0 / SQLite 3.45 のライブラリが入っていないため、sf や関連パッケージを読み込む前に export する。
+
 ```
 export　LD_LIBRARY_PATH=/opt/ohpc/pub/apps/gdal/3.8.5/lib64:/opt/ohpc/pub/apps/gdal/3.8.5/lib:/opt/ohpc/pub/apps/geos/3.9.5/lib:/opt/ohpc/pub/apps/proj/9.4.0/lib64:/opt/ohpc/pub/apps/sqlite/3.45/lib:$LD_LIBRARY_PATH
+```
+
+```
+# 必要ならExportすべきものの確認
+ls -d /opt/ohpc/pub/apps/gdal/* /opt/ohpc/pub/apps/geos/* /opt/ohpc/pub/apps/proj/* /opt/ohpc/pub/apps/sqlite/* 2>/dev/null
+ls -ld /opt/ohpc/pub/apps/gdal/3.8.5/lib* /opt/ohpc/pub/apps/geos/3.9.5/lib* /opt/ohpc/pub/apps/proj/9.4.0/lib* /opt/ohpc/pub/apps/sqlite/3.45/lib* 2>/dev/null
 ```
 
 (3) R スクリプトを実行する
