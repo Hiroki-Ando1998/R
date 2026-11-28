@@ -1,3 +1,11 @@
+# Version management & update
+
+
+```r
+setwd("C:/CDC_WastewaterSurveillance")
+```
+
+
 # Overview
 This repository serves as a personal notebook in which I recorded my learning process as a beginner in R. It includes the following contents.
 1. [Data organization](https://github.com/Hiroki-Ando1998/R/tree/main/Data_organization): Methods for cleaning, seeing basic statistics and transforming raw data into analyzable formats in R.
