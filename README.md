@@ -10,20 +10,17 @@ packageVersion("dplyr")
 ```
 
 1. Install [New Version: click .exe](https://cran.r-project.org/bin/windows/base/old/) (or [website](https://www.r-project.org/))
-2. If necesarily, delete all package from the defalt file of the local desktop (check libPaths())
-3. Install new R package appropriate for the latest version of R
+2. If necessary, delete all packages from the default local library folder (check .libPaths()).
+3. Install updated R packages compatible with the latest R version.
 
 ```r
 target_lib <- .libPaths()[1]
-print(target_lib)
-
 install.packages(c("dplyr", "tidyr", "plyr", "ggplot2", "cowplot", "readr", "rstan", "fmesher"),lib = target_lib)
 
-# 2. INLA を公式リポジトリから target_lib へインストール
+# 2INLA を公式リポジトリから target_lib へインストール
 install.packages("INLA", repos = c(getOption("repos"), INLA = "https://inla.r-inla-download.org/R/stable"),
   dep = FALSE,  lib = target_lib)
 
-# 3. 読み込み確認
 library(dplyr)
 library(tidyr)
 library(plyr)
