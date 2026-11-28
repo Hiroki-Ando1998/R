@@ -16,6 +16,8 @@ packageVersion("dplyr")
 ```r
 target_lib <- .libPaths()[1]
 install.packages(c("dplyr", "tidyr", "plyr", "ggplot2", "cowplot", "readr", "rstan", "fmesher"),lib = target_lib)
+install.packages("sn")
+
 
 # 2INLA を公式リポジトリから target_lib へインストール
 install.packages("INLA", repos = c(getOption("repos"), INLA = "https://inla.r-inla-download.org/R/stable"),
