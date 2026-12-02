@@ -1,7 +1,6 @@
 
 ## Time-series Analysis
-[Rcode_1](https://github.com/Hiroki-Ando1998/R/blob/main/INLA/01.INLA.R)
-
+[Rcode_1](https://github.com/Hiroki-Ando1998/R/blob/main/INLA/01.INLA.R):
 In wastewater surveillance, a detection method used can be changed midway.
 For instance, wastewater scan changed primers for IAV from "infa1" to "infa1 and infa2 combined" during the study period.
 The change of detection methods leads to change in the senstivity and observed values of wastewater concentration, hindering the accurate understanding of wastewater concentration dynamics over time.
@@ -25,3 +24,5 @@ We observed that adding these equations complicates parameter convergence,
 particularly for $\sigma_1$, $\delta_{\mathrm{scan}}$, and $\delta_{\mathrm{state}}$.
 Because $\sigma_1$ is empirically known to be around 0.01, we fixed it at 0.015. 
 This enabled convergence across all parameters.
+
+## Spatial modeling
