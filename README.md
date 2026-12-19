@@ -1,5 +1,17 @@
 # Version management & update
 
+### Save pakcages in a appopriate folder
+1. ライブラリ保存先を OneDrive外・半角英数字のみ のフォルダへ: C:\R_package など、日本語やスペースを含まないフォルダを手動で作成する。
+2. Windowsのスタートメニューで「環境変数」と検索し、「環境変数を編集」を開く。
+3. ユーザー環境変数にある R_LIBS_USER を選択して「編集」をクリックし、値を C:\R_package に変更して「OK」を押す（なければ「新規」で作成）。
+4. R / RStudio を完全に再起動し、コンソールで以下を実行します。
+
+```r
+.libPaths()
+```
+先頭（[1]）に "C:/R_package" が表示されていれば切り替え成功。
+
+### Version check
 ```r
 R.version.string
 R.version[c("version.string", "platform", "os")]
