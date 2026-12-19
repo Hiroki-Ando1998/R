@@ -15,7 +15,7 @@ packageVersion("dplyr")
 
 ```r
 target_lib <- .libPaths()[1]
-install.packages(c("dplyr", "tidyr", "plyr", "ggplot2", "cowplot", "readr", "rstan", "fmesher"),lib = target_lib)
+install.packages(c("dplyr", "tidyr", "plyr", "ggplot2", "cowplot", "readr", "rstan", "rstudioapi", "fmesher"), lib = target_lib)
 install.packages("sn")
 
 
